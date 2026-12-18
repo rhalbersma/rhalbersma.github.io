@@ -16,6 +16,7 @@ copyright: Copyright Rein Halbersma 2026, under the Boost Software License, Vers
 nav:
   - Home: index.md
   - xstd: xstd.md
+  - ludi: ludi.md
 
 theme:
   name: material
@@ -41,7 +42,12 @@ markdown_extensions:
       permalink: true
   - pymdownx.highlight
   - pymdownx.inlinehilite
-  - pymdownx.superfences
+  - pymdownx.superfences:
+      # Mermaid diagrams, which the Material theme renders from a fenced block.
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
 
 validation:
   links:
