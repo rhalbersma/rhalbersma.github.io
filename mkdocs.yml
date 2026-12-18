@@ -1,0 +1,55 @@
+#          Copyright Rein Halbersma 2026.
+# Distributed under the Boost Software License, Version 1.0.
+#    (See accompanying file LICENSE_1_0.txt or copy at
+#          http://www.boost.org/LICENSE_1_0.txt)
+
+# The site at rhalbersma.github.io, beside the project sites each library deploys at rhalbersma.github.io/<library>/.
+
+site_name: Rein Halbersma
+site_description: C++ libraries that extend the standard library, and the board games built on them
+site_url: https://rhalbersma.github.io/
+repo_url: https://github.com/rhalbersma
+repo_name: rhalbersma
+edit_uri: ""
+copyright: Copyright Rein Halbersma 2026, under the Boost Software License, Version 1.0
+
+nav:
+  - Home: index.md
+  - xstd: xstd.md
+  - ludi: ludi.md
+
+theme:
+  name: material
+  features:
+    - content.code.copy
+    - navigation.top
+    - search.highlight
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+
+markdown_extensions:
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - pymdownx.superfences:
+      # Mermaid diagrams, which the Material theme renders from a fenced block.
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+validation:
+  links:
+    anchors: warn
+    unrecognized_links: warn
